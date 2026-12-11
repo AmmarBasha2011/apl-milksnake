@@ -1,0 +1,20 @@
+{
+  "name": "milksnake",
+  "package": "milksnake",
+  "version": "1.0.0",
+  "title": "مكتبة milksnake للغة APL",
+  "description": "مكتبة milksnake للغة APL. كلمات عربية للغة APL تلف حزمة milksnake.",
+  "entry": "milksnake_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "milksnake"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "milksnake"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-milksnake"
+}
