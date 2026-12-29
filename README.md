@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة milksnake للغة APL
 
 مكتبة milksnake للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `milksnake`.
